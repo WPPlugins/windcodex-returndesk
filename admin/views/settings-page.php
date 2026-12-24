@@ -73,9 +73,9 @@ if ( class_exists( 'ReturnDesk_Requests_Store' ) ) {
 <div class="gg-wrap wrap">
 <?php do_action( 'returndesk_before_settings' ); ?>
 <div class="gg-tabs-nav" role="tablist">
-	<button class="gg-tab-btn gg-tab-active" data-tab="general" data-breadcrumb="General"><span class="dashicons dashicons-admin-appearance"></span><?php esc_html_e( 'General', 'windcodex-returndesk' ); ?></button>
-	<button class="gg-tab-btn" data-tab="advanced" data-breadcrumb="Advanced"><span class="dashicons dashicons-admin-generic"></span><?php esc_html_e( 'Advanced', 'windcodex-returndesk' ); ?></button>
-	<button class="gg-tab-btn" data-tab="requests" data-breadcrumb="Requests"><span class="dashicons dashicons-list-view"></span><?php esc_html_e( 'Requests', 'windcodex-returndesk' ); ?></button>
+	<button class="gg-tab-btn gg-tab-active" data-tab="general" data-breadcrumb="<?php esc_attr_e( 'General', 'windcodex-returndesk' ); ?>"><span class="dashicons dashicons-admin-appearance"></span><?php esc_html_e( 'General', 'windcodex-returndesk' ); ?></button>
+	<button class="gg-tab-btn" data-tab="advanced" data-breadcrumb="<?php esc_attr_e( 'Advanced', 'windcodex-returndesk' ); ?>"><span class="dashicons dashicons-admin-generic"></span><?php esc_html_e( 'Advanced', 'windcodex-returndesk' ); ?></button>
+	<button class="gg-tab-btn" data-tab="requests" data-breadcrumb="<?php esc_attr_e( 'Requests', 'windcodex-returndesk' ); ?>"><span class="dashicons dashicons-list-view"></span><?php esc_html_e( 'Requests', 'windcodex-returndesk' ); ?></button>
 		<button class="gg-tab-btn" data-tab="pro" data-breadcrumb="<?php esc_attr_e( 'PRO Features', 'windcodex-returndesk' ); ?>"><span class="dashicons dashicons-awards"></span><?php esc_html_e( 'PRO Features', 'windcodex-returndesk' ); ?></button>
 </div>
 

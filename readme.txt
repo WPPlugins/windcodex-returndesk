@@ -1,16 +1,16 @@
 === WindCodex ReturnDesk – WooCommerce Returns, Refunds & RMA Management ===
 Contributors: windcodex
-Tags: woocommerce returns, refund, rma, return management, woocommerce
-Requires at least: 6.9
+Tags: woocommerce returns, woocommerce refunds, rma, return management, return request
+Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 Requires PHP: 7.4
 WC requires at least: 7.0
 WC tested up to: 11.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Automate WooCommerce returns and refunds. Self-service return portal, email notifications, RMA management – no SaaS required.
+Free WooCommerce returns and refunds: customers request returns from My Account, you approve and track every RMA. Email notices, no SaaS.
 
 == Description ==
 
@@ -51,7 +51,7 @@ No external SaaS, no monthly fee, no complex setup. Configure your return window
 * **Return reasons list** – Configure your own list of selectable return reasons for customers to choose from.
 * **Custom success message** – Set the message customers see after successfully submitting a return request.
 * **Terms & conditions integration** – Link your returns T&C page in the return request flow.
-* **Translation ready** – POT file included in the `languages` directory. Works with Loco Translate.
+* **Translation ready** – Includes Spanish, French, German, Italian, Dutch and Brazilian Portuguese. POT file in the `languages` directory, works with Loco Translate.
 
 = Free Version Settings =
 
@@ -76,7 +76,7 @@ No external SaaS, no monthly fee, no complex setup. Configure your return window
 
 = Requirements =
 
-* WordPress 5.8 or higher
+* WordPress 6.0 or higher
 * WooCommerce 7.0 or higher
 * PHP 7.4 or higher
 
@@ -87,7 +87,7 @@ Need auto-approvals, exchanges, store credit, partial returns, or WhatsApp notif
 
 = Works With =
 
-* **WooCommerce 7.0 or newer** with WordPress 5.8 and PHP 7.4 or newer
+* **WooCommerce 7.0 or newer** with WordPress 6.0 and PHP 7.4 or newer
 * **HPOS** – High-Performance Order Storage is supported
 * **Subscription orders** – return requests work on any order type WooCommerce creates, based on your eligibility settings
 * **Translations** – translation ready
@@ -106,6 +106,7 @@ Need auto-approvals, exchanges, store credit, partial returns, or WhatsApp notif
 
 = More Plugins by WindCodex =
 
+* **[AI Agent Control](https://wordpress.org/plugins/windcodex-ai-agent-control/)** – Control what Claude, ChatGPT and other AI apps can do on your site: per-tool permissions, activity log and a kill switch.
 * **[GeoBlock](https://wordpress.org/plugins/windcodex-geoblock/)** – Restrict WooCommerce products by country: hide them, block purchase or sell only to chosen countries.
 * **[ScraperBlock](https://wordpress.org/plugins/windcodex-scraperblock/)** – Block AI scrapers, price bots and content theft from your WordPress and WooCommerce site.
 * **[SwitchUser](https://wordpress.org/plugins/windcodex-switchuser/)** – Switch to any user or log in as a customer in one click, with no passwords.
@@ -185,7 +186,7 @@ Yes. Place a test order in your own store, set its status to Completed (or whate
 
 = Does ReturnDesk support multiple languages? =
 
-Yes. A POT file is included in the `languages` directory and the plugin is fully translation-ready. Use Loco Translate or any standard WordPress translation tool.
+Yes. Spanish, French, German, Italian, Dutch and Brazilian Portuguese translations are included. For other languages, a POT file is in the `languages` directory. Use Loco Translate or any standard WordPress translation tool.
 
 = Can customers request exchanges instead of refunds? =
 
@@ -236,6 +237,11 @@ Yes. ReturnDesk is compatible with WooCommerce High-Performance Order Storage (H
 
 == Changelog ==
 
+= 1.0.6 =
+* New: Spanish, French, German, Italian, Dutch and Brazilian Portuguese translations.
+* New: a first-order offer box (20% off with code WELCOME20) at the top of the PRO tab.
+* Changed: Lowered the minimum requirement to WordPress 6.0 so more sites can install it.
+
 = 1.0.5 =
 * Fix: A rejected or cancelled request no longer stops the customer from submitting a new one.
 * Added: "PRO Features" tab that shows what the PRO edition adds. It replaces the PRO banner on the settings page.
@@ -272,6 +278,9 @@ Yes. ReturnDesk is compatible with WooCommerce High-Performance Order Storage (H
 * POT file included for full translation support.
 
 == Upgrade Notice ==
+
+= 1.0.6 =
+Lowers the minimum WordPress version to 6.0, and adds a first-order offer on the PRO tab. Adds six translations. No database changes – safe to update.
 
 = 1.0.5 =
 Customers can send a new request after a rejected or cancelled one. Refreshed settings screen. No database changes – safe to update.

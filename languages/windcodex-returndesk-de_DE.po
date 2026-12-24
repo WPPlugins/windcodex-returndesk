@@ -1,0 +1,1739 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WindCodex ReturnDesk 1.0.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/windcodex-returndesk\n"
+"POT-Creation-Date: 2026-12-24T05:11:24+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: windcodex-returndesk\n"
+"PO-Revision-Date: 2026-12-24T05:11:24+00:00\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language-Team: German\n"
+
+#: admin/class-returndesk-admin.php:18
+msgid "ReturnDesk Settings"
+msgstr "ReturnDesk-Einstellungen"
+
+#: admin/class-returndesk-admin.php:19
+#: admin/views/settings-page.php:34
+msgid "ReturnDesk"
+msgstr "ReturnDesk"
+
+#: admin/class-returndesk-admin.php:148
+#: admin/views/settings-page.php:730
+msgid "Return Requests"
+msgstr "Rücksendeanfragen"
+
+#: admin/class-returndesk-admin.php:152
+#: admin/views/settings-page.php:773
+msgid "No requests found."
+msgstr "Keine Anfragen gefunden."
+
+#: admin/class-returndesk-admin.php:180
+#: includes/class-returndesk-frontend.php:573
+#: includes/class-returndesk-frontend.php:657
+#: includes/class-returndesk-frontend.php:1885
+msgid "Return"
+msgstr "Rücksendung"
+
+#: admin/class-returndesk-admin.php:207
+#: admin/class-returndesk-admin.php:232
+#: admin/class-returndesk-admin.php:252
+#: admin/class-returndesk-admin.php:382
+#: admin/class-returndesk-admin.php:637
+#: admin/class-returndesk-admin.php:755
+msgid "Your session expired. Reload the page and try again."
+msgstr "Deine Sitzung ist abgelaufen. Lade die Seite neu und versuche es erneut."
+
+#: admin/class-returndesk-admin.php:211
+#: admin/class-returndesk-admin.php:236
+#: admin/class-returndesk-admin.php:256
+#: admin/class-returndesk-admin.php:386
+#: admin/class-returndesk-admin.php:641
+#: admin/class-returndesk-admin.php:759
+#: admin/class-returndesk-notices.php:88
+msgid "You don't have access. Ask a site administrator."
+msgstr "Du hast keinen Zugriff. Wende dich an einen Administrator der Website."
+
+#: admin/class-returndesk-admin.php:224
+#: admin/class-returndesk-admin.php:729
+msgid "Settings saved. Your changes are live."
+msgstr "Einstellungen gespeichert. Deine Änderungen sind aktiv."
+
+#: admin/class-returndesk-admin.php:244
+#: admin/class-returndesk-admin.php:732
+msgid "Settings reset. Default values are back."
+msgstr "Einstellungen zurückgesetzt. Die Standardwerte sind wiederhergestellt."
+
+#: admin/class-returndesk-admin.php:268
+msgid "Please enter a valid email address."
+msgstr "Bitte gib eine gültige E-Mail-Adresse ein."
+
+#: admin/class-returndesk-admin.php:344
+msgid "Selected email template is disabled."
+msgstr "Die gewählte E-Mail-Vorlage ist deaktiviert."
+
+#: admin/class-returndesk-admin.php:347
+msgid "Email subject/body cannot be empty."
+msgstr "Betreff und Text der E-Mail dürfen nicht leer sein."
+
+#: admin/class-returndesk-admin.php:372
+#: admin/class-returndesk-admin.php:743
+msgid "Could not send test email."
+msgstr "Die Test-E-Mail konnte nicht gesendet werden."
+
+#: admin/class-returndesk-admin.php:375
+msgid "Test email sent. Check your inbox."
+msgstr "Test-E-Mail gesendet. Prüfe deinen Posteingang."
+
+#: admin/class-returndesk-admin.php:394
+#: admin/class-returndesk-admin.php:404
+#: admin/class-returndesk-admin.php:646
+#: admin/class-returndesk-admin.php:652
+msgid "Invalid request."
+msgstr "Ungültige Anfrage."
+
+#: admin/class-returndesk-admin.php:398
+msgid "Invalid status."
+msgstr "Ungültiger Status."
+
+#: admin/class-returndesk-admin.php:407
+msgid "Only return requests can be managed in free version."
+msgstr "In der kostenlosen Version können nur Rücksendeanfragen verwaltet werden."
+
+#: admin/class-returndesk-admin.php:417
+msgid "Request updated."
+msgstr "Anfrage aktualisiert."
+
+#: admin/class-returndesk-admin.php:580
+#: admin/class-returndesk-admin.php:1008
+#: includes/class-returndesk-frontend.php:886
+msgid "Product"
+msgstr "Produkt"
+
+#: admin/class-returndesk-admin.php:581
+#: admin/class-returndesk-admin.php:1009
+#: admin/views/settings-page.php:939
+#: includes/class-returndesk-frontend.php:887
+msgid "Price"
+msgstr "Preis"
+
+#: admin/class-returndesk-admin.php:582
+#: admin/views/settings-page.php:938
+msgid "Quantity"
+msgstr "Menge"
+
+#. translators: %s: phone number
+#: admin/class-returndesk-admin.php:610
+#: admin/class-returndesk-admin.php:624
+#: admin/views/settings-page.php:348
+#: admin/views/settings-page.php:377
+#: includes/class-returndesk-frontend.php:1740
+#, php-format
+msgid "Phone: %s"
+msgstr "Telefon: %s"
+
+#: admin/class-returndesk-admin.php:657
+#: admin/class-returndesk-admin.php:735
+msgid "Could not delete request."
+msgstr "Die Anfrage konnte nicht gelöscht werden."
+
+#: admin/class-returndesk-admin.php:662
+msgid "Request deleted."
+msgstr "Anfrage gelöscht."
+
+#: admin/class-returndesk-admin.php:728
+msgid "Saving..."
+msgstr "Wird gespeichert..."
+
+#: admin/class-returndesk-admin.php:730
+msgid "Could not save. Please try again."
+msgstr "Speichern nicht möglich. Bitte versuche es erneut."
+
+#: admin/class-returndesk-admin.php:731
+msgid "Reset all settings to default values?"
+msgstr "Alle Einstellungen auf die Standardwerte zurücksetzen?"
+
+#: admin/class-returndesk-admin.php:733
+msgid "Could not update request status."
+msgstr "Der Status der Anfrage konnte nicht aktualisiert werden."
+
+#: admin/class-returndesk-admin.php:734
+msgid "Delete this request permanently?"
+msgstr "Diese Anfrage dauerhaft löschen?"
+
+#: admin/class-returndesk-admin.php:736
+#: admin/views/settings-page.php:884
+#: admin/views/settings-page.php:884
+#: admin/views/settings-page.php:886
+msgid "Approve"
+msgstr "Genehmigen"
+
+#: admin/class-returndesk-admin.php:737
+#: admin/views/settings-page.php:888
+#: admin/views/settings-page.php:888
+#: admin/views/settings-page.php:890
+msgid "Reject"
+msgstr "Ablehnen"
+
+#: admin/class-returndesk-admin.php:738
+#: admin/views/settings-page.php:893
+#: admin/views/settings-page.php:893
+#: admin/views/settings-page.php:895
+msgid "Delete"
+msgstr "Löschen"
+
+#: admin/class-returndesk-admin.php:739
+msgid "Attachment Preview"
+msgstr "Vorschau des Anhangs"
+
+#: admin/class-returndesk-admin.php:740
+#: admin/views/settings-page.php:975
+#: includes/class-returndesk-frontend.php:1060
+msgid "Close"
+msgstr "Schließen"
+
+#: admin/class-returndesk-admin.php:741
+msgid "Back"
+msgstr "Zurück"
+
+#: admin/class-returndesk-admin.php:742
+msgid "Next"
+msgstr "Weiter"
+
+#: admin/class-returndesk-admin.php:744
+#: admin/views/settings-page.php:664
+msgid "Subject"
+msgstr "Betreff"
+
+#: admin/class-returndesk-admin.php:745
+msgid "Message"
+msgstr "Nachricht"
+
+#: admin/class-returndesk-admin.php:888
+msgid "This template is currently disabled."
+msgstr "Diese Vorlage ist derzeit deaktiviert."
+
+#: admin/class-returndesk-admin.php:1010
+#: includes/class-returndesk-frontend.php:888
+msgid "Return Quantity"
+msgstr "Rücksendemenge"
+
+#: admin/class-returndesk-admin.php:1012
+msgid "T-shirt"
+msgstr "T-Shirt"
+
+#: admin/class-returndesk-admin.php:1023
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: admin/class-returndesk-admin.php:1024
+msgid "Docs"
+msgstr "Doku"
+
+#: admin/class-returndesk-notices.php:57
+msgid "Is ReturnDesk saving you time on returns?"
+msgstr "Spart ReturnDesk dir Zeit bei Rücksendungen?"
+
+#: admin/class-returndesk-notices.php:60
+msgid "You've been using ReturnDesk for 7 days — we hope it's making your return process smoother and saving you hours of manual work."
+msgstr "Du nutzt ReturnDesk seit 7 Tagen – wir hoffen, es macht deine Rücksendungen reibungsloser und spart dir Stunden an Handarbeit."
+
+#: admin/class-returndesk-notices.php:62
+msgid "If it's been helpful, a quick review on WordPress.org takes less than 2 minutes and helps thousands of other store owners find the plugin."
+msgstr "Wenn es dir geholfen hat: Eine kurze Bewertung auf WordPress.org dauert weniger als 2 Minuten und hilft tausenden Shopbetreibern, das Plugin zu finden."
+
+#: admin/class-returndesk-notices.php:69
+msgid "Leave a Review"
+msgstr "Bewertung abgeben"
+
+#: admin/class-returndesk-notices.php:72
+msgid "I already did"
+msgstr "Habe ich schon"
+
+#: admin/class-returndesk-notices.php:75
+msgid "Maybe Later"
+msgstr "Vielleicht später"
+
+#: admin/views/settings-page.php:13
+msgid "Pending payment"
+msgstr "Zahlung ausstehend"
+
+#: admin/views/settings-page.php:14
+msgid "Processing"
+msgstr "In Bearbeitung"
+
+#: admin/views/settings-page.php:15
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+#: admin/views/settings-page.php:16
+msgid "On hold"
+msgstr "In Wartestellung"
+
+#: admin/views/settings-page.php:36
+#: admin/views/settings-page.php:76
+msgid "General"
+msgstr "Allgemein"
+
+#: admin/views/settings-page.php:41
+msgid "Help"
+msgstr "Hilfe"
+
+#: admin/views/settings-page.php:45
+msgid "Need a hand?"
+msgstr "Brauchst du Hilfe?"
+
+#: admin/views/settings-page.php:46
+msgid "ReturnDesk help and links"
+msgstr "ReturnDesk-Hilfe und Links"
+
+#: admin/views/settings-page.php:50
+msgid "Documentation"
+msgstr "Dokumentation"
+
+#: admin/views/settings-page.php:55
+msgid "Support Forum"
+msgstr "Support-Forum"
+
+#: admin/views/settings-page.php:60
+msgid "Submit a Review"
+msgstr "Bewertung schreiben"
+
+#: admin/views/settings-page.php:65
+msgid "See PRO features"
+msgstr "PRO-Funktionen ansehen"
+
+#: admin/views/settings-page.php:77
+msgid "Advanced"
+msgstr "Erweitert"
+
+#: admin/views/settings-page.php:78
+#: admin/views/tab-pro.php:23
+#: admin/views/tab-pro.php:87
+msgid "Requests"
+msgstr "Anfragen"
+
+#: admin/views/settings-page.php:79
+#: admin/views/settings-page.php:79
+msgid "PRO Features"
+msgstr "PRO-Funktionen"
+
+#: admin/views/settings-page.php:96
+msgid "Returns are on."
+msgstr "Rücksendungen sind aktiviert."
+
+#. translators: 1: list of order statuses, 2: number of days
+#: admin/views/settings-page.php:101
+#, php-format
+msgid "Customers can request a return for %1$s orders, up to %2$s day after completion (or payment, if not completed yet)."
+msgid_plural "Customers can request a return for %1$s orders, up to %2$s days after completion (or payment, if not completed yet)."
+msgstr[0] "Kunden können für Bestellungen mit Status %1$s eine Rücksendung anfragen, bis zu %2$s Tag nach Abschluss (oder Zahlung, falls noch nicht abgeschlossen)."
+msgstr[1] "Kunden können für Bestellungen mit Status %1$s eine Rücksendung anfragen, bis zu %2$s Tage nach Abschluss (oder Zahlung, falls noch nicht abgeschlossen)."
+
+#: admin/views/settings-page.php:107
+msgid "Returns are switched off."
+msgstr "Rücksendungen sind ausgeschaltet."
+
+#: admin/views/settings-page.php:108
+msgid "Customers cannot submit return requests until you turn on Enable returns."
+msgstr "Kunden können keine Rücksendungen anfragen, bis du „Rücksendungen aktivieren“ einschaltest."
+
+#: admin/views/settings-page.php:116
+msgid "Common Settings"
+msgstr "Allgemeine Einstellungen"
+
+#: admin/views/settings-page.php:117
+msgid "Shared request rules and order-level eligibility."
+msgstr "Gemeinsame Regeln für Anfragen und berechtigte Bestellungen."
+
+#: admin/views/settings-page.php:122
+msgid "Toggle Common Settings section"
+msgstr "Abschnitt „Allgemeine Einstellungen“ ein-/ausklappen"
+
+#: admin/views/settings-page.php:130
+msgid "Allowed Order Statuses"
+msgstr "Zulässige Bestellstatus"
+
+#: admin/views/settings-page.php:131
+msgid "Only orders in these statuses can create requests"
+msgstr "Nur Bestellungen mit diesen Status können Anfragen erstellen"
+
+#: admin/views/settings-page.php:134
+msgid "Select order statuses..."
+msgstr "Bestellstatus wählen..."
+
+#: admin/views/settings-page.php:144
+msgid "Terms & Conditions Page"
+msgstr "Seite mit den AGB"
+
+#: admin/views/settings-page.php:152
+msgid "-- Select Page --"
+msgstr "-- Seite wählen --"
+
+#: admin/views/settings-page.php:164
+msgid "Customer Success Message"
+msgstr "Erfolgsmeldung für Kunden"
+
+#: admin/views/settings-page.php:165
+msgid "Shown after customer submits a request"
+msgstr "Wird angezeigt, nachdem der Kunde eine Anfrage gesendet hat"
+
+#: admin/views/settings-page.php:175
+msgid "Return Address"
+msgstr "Rücksendeadresse"
+
+#: admin/views/settings-page.php:176
+msgid "Address shown to customers for return shipments."
+msgstr "Adresse, die Kunden für Rücksendungen angezeigt wird."
+
+#: admin/views/settings-page.php:180
+msgid "Address Line 1"
+msgstr "Adresszeile 1"
+
+#: admin/views/settings-page.php:181
+msgid "Address Line 2"
+msgstr "Adresszeile 2"
+
+#: admin/views/settings-page.php:182
+msgid "City"
+msgstr "Stadt"
+
+#: admin/views/settings-page.php:189
+msgid "Country / State"
+msgstr "Land / Bundesland"
+
+#: admin/views/settings-page.php:193
+msgid "Select a country / state..."
+msgstr "Land / Bundesland wählen..."
+
+#: admin/views/settings-page.php:199
+msgid "State"
+msgstr "Bundesland"
+
+#: admin/views/settings-page.php:200
+msgid "Country"
+msgstr "Land"
+
+#: admin/views/settings-page.php:203
+msgid "Postcode / ZIP"
+msgstr "Postleitzahl"
+
+#: admin/views/settings-page.php:204
+msgid "Phone Number"
+msgstr "Telefonnummer"
+
+#: admin/views/settings-page.php:210
+msgid "Return Settings"
+msgstr "Rücksendeeinstellungen"
+
+#: admin/views/settings-page.php:211
+msgid "Configure return-specific behavior for your store."
+msgstr "Lege fest, wie Rücksendungen in deinem Shop funktionieren."
+
+#: admin/views/settings-page.php:217
+msgid "Enable Returns"
+msgstr "Rücksendungen aktivieren"
+
+#: admin/views/settings-page.php:218
+msgid "Allow customer initiated return requests"
+msgstr "Rücksendeanfragen durch Kunden erlauben"
+
+#: admin/views/settings-page.php:227
+msgid "Customers can submit returns"
+msgstr "Kunden können Rücksendungen anfragen"
+
+#: admin/views/settings-page.php:228
+msgid "When disabled, return requests are blocked globally."
+msgstr "Wenn deaktiviert, sind Rücksendeanfragen überall gesperrt."
+
+#: admin/views/settings-page.php:236
+msgid "Return Window (days)"
+msgstr "Rückgabefrist (Tage)"
+
+#: admin/views/settings-page.php:237
+msgid "Maximum days from order date to allow returns"
+msgstr "Höchstzahl der Tage ab Bestelldatum für Rücksendungen"
+
+#: admin/views/settings-page.php:244
+msgid "Allow Returns For Sale Products"
+msgstr "Rücksendung reduzierter Produkte erlauben"
+
+#: admin/views/settings-page.php:253
+msgid "Allow returns for discounted/sale items"
+msgstr "Rücksendungen für rabattierte Artikel erlauben"
+
+#: admin/views/settings-page.php:261
+#: includes/class-returndesk-frontend.php:1063
+#: includes/class-returndesk-frontend.php:1445
+msgid "Return Guidelines"
+msgstr "Rücksendehinweise"
+
+#: admin/views/settings-page.php:262
+msgid "Shown to customers when they submit or view an approved return."
+msgstr "Werden Kunden beim Anfragen oder Ansehen einer genehmigten Rücksendung angezeigt."
+
+#: admin/views/settings-page.php:283
+msgid "Return Reasons (one per line)"
+msgstr "Rücksendegründe (einer pro Zeile)"
+
+#. translators: 1: number of emails switched on, 2: total number of emails
+#: admin/views/settings-page.php:304
+#, php-format
+msgid "%1$d of %2$d emails is switched on."
+msgid_plural "%1$d of %2$d emails are switched on."
+msgstr[0] "%1$d von %2$d E-Mails ist aktiviert."
+msgstr[1] "%1$d von %2$d E-Mails sind aktiviert."
+
+#. translators: 1: number of emails switched on, 2: total number of emails
+#: admin/views/settings-page.php:307
+msgid "Open a template to preview it or send a test email."
+msgstr "Öffne eine Vorlage für die Vorschau oder eine Test-E-Mail."
+
+#: admin/views/settings-page.php:314
+msgid "Email Notifications"
+msgstr "E-Mail-Benachrichtigungen"
+
+#: admin/views/settings-page.php:315
+msgid "Manage admin/customer templates and delivery behavior."
+msgstr "Vorlagen für Administrator und Kunden sowie den Versand verwalten."
+
+#: admin/views/settings-page.php:321
+msgid "Admin Notification Email"
+msgstr "E-Mail für Administrator-Benachrichtigungen"
+
+#: admin/views/settings-page.php:322
+msgid "Leave blank to use site admin email"
+msgstr "Leer lassen, um die Administrator-E-Mail der Website zu nutzen"
+
+#: admin/views/settings-page.php:390
+msgid "Email Type"
+msgstr "E-Mail-Typ"
+
+#: admin/views/settings-page.php:391
+msgid "Pick a template to edit and preview"
+msgstr "Vorlage zum Bearbeiten und Ansehen wählen"
+
+#: admin/views/settings-page.php:395
+msgid "New Request (Admin)"
+msgstr "Neue Anfrage (Administrator)"
+
+#: admin/views/settings-page.php:396
+msgid "New Request (Customer)"
+msgstr "Neue Anfrage (Kunde)"
+
+#: admin/views/settings-page.php:397
+msgid "Return Approved (Customer)"
+msgstr "Rücksendung genehmigt (Kunde)"
+
+#: admin/views/settings-page.php:398
+msgid "Return Rejected (Customer)"
+msgstr "Rücksendung abgelehnt (Kunde)"
+
+#: admin/views/settings-page.php:399
+msgid "Return Cancelled (Customer)"
+msgstr "Rücksendung storniert (Kunde)"
+
+#: admin/views/settings-page.php:407
+#: admin/views/settings-page.php:449
+#: admin/views/settings-page.php:491
+#: admin/views/settings-page.php:533
+#: admin/views/settings-page.php:575
+msgid "Enable"
+msgstr "Aktivieren"
+
+#: admin/views/settings-page.php:414
+msgid "Send admin email when a new request is created"
+msgstr "Administrator per E-Mail über neue Anfragen informieren"
+
+#: admin/views/settings-page.php:421
+#: admin/views/settings-page.php:463
+#: admin/views/settings-page.php:505
+#: admin/views/settings-page.php:547
+#: admin/views/settings-page.php:589
+msgid "Email Subject"
+msgstr "E-Mail-Betreff"
+
+#: admin/views/settings-page.php:427
+#: admin/views/settings-page.php:469
+#: admin/views/settings-page.php:511
+#: admin/views/settings-page.php:553
+#: admin/views/settings-page.php:595
+msgid "Email Heading"
+msgstr "E-Mail-Überschrift"
+
+#: admin/views/settings-page.php:432
+#: admin/views/settings-page.php:474
+#: admin/views/settings-page.php:516
+#: admin/views/settings-page.php:558
+#: admin/views/settings-page.php:600
+msgid "Email Content"
+msgstr "E-Mail-Inhalt"
+
+#: admin/views/settings-page.php:437
+#: admin/views/settings-page.php:479
+#: admin/views/settings-page.php:521
+#: admin/views/settings-page.php:563
+#: admin/views/settings-page.php:605
+msgid "Return Items Title"
+msgstr "Titel der Rücksendeartikel"
+
+#: admin/views/settings-page.php:442
+#: admin/views/settings-page.php:484
+#: admin/views/settings-page.php:526
+#: admin/views/settings-page.php:568
+#: admin/views/settings-page.php:610
+msgid "Additional Content"
+msgstr "Zusätzlicher Inhalt"
+
+#: admin/views/settings-page.php:456
+msgid "Send customer email after creating request"
+msgstr "Kunden nach Erstellen der Anfrage eine E-Mail senden"
+
+#: admin/views/settings-page.php:498
+#: admin/views/settings-page.php:540
+#: admin/views/settings-page.php:582
+msgid "Send customer email on status changes"
+msgstr "Kunden bei Statusänderungen eine E-Mail senden"
+
+#: admin/views/settings-page.php:617
+msgid "Available Placeholders"
+msgstr "Verfügbare Platzhalter"
+
+#: admin/views/settings-page.php:644
+msgid "Desktop preview"
+msgstr "Desktop-Vorschau"
+
+#: admin/views/settings-page.php:647
+msgid "Mobile preview"
+msgstr "Mobil-Vorschau"
+
+#: admin/views/settings-page.php:653
+msgid "test@example.com"
+msgstr "test@example.com"
+
+#: admin/views/settings-page.php:654
+msgid "Send a test email"
+msgstr "Test-E-Mail senden"
+
+#: admin/views/settings-page.php:660
+msgid "To"
+msgstr "An"
+
+#: admin/views/settings-page.php:673
+msgid "Email preview"
+msgstr "E-Mail-Vorschau"
+
+#. translators: %d: number of requests waiting
+#: admin/views/settings-page.php:706
+#, php-format
+msgid "%d return request is waiting for your review."
+msgid_plural "%d return requests are waiting for your review."
+msgstr[0] "%d Rücksendeanfrage wartet auf deine Prüfung."
+msgstr[1] "%d Rücksendeanfragen warten auf deine Prüfung."
+
+#. translators: %d: number of requests waiting
+#: admin/views/settings-page.php:708
+msgid "No return requests are waiting for review."
+msgstr "Keine Rücksendeanfragen zur Prüfung offen."
+
+#: admin/views/settings-page.php:714
+msgid "Counted from your 50 most recent requests."
+msgstr "Gezählt aus deinen 50 neuesten Anfragen."
+
+#. translators: %d: number of return requests
+#: admin/views/settings-page.php:717
+#, php-format
+msgid "%d return request received so far."
+msgid_plural "%d return requests received so far."
+msgstr[0] "Bisher %d Rücksendeanfrage erhalten."
+msgstr[1] "Bisher %d Rücksendeanfragen erhalten."
+
+#: admin/views/settings-page.php:721
+msgid "No return requests yet."
+msgstr "Noch keine Rücksendeanfragen."
+
+#: admin/views/settings-page.php:722
+msgid "New requests from customers will appear here."
+msgstr "Neue Anfragen von Kunden erscheinen hier."
+
+#: admin/views/settings-page.php:731
+msgid "Latest return requests submitted by customers."
+msgstr "Die neuesten Rücksendeanfragen deiner Kunden."
+
+#: admin/views/settings-page.php:736
+msgid "Search by ID, order, reason..."
+msgstr "Nach ID, Bestellung, Grund suchen..."
+
+#: admin/views/settings-page.php:738
+msgid "All Statuses"
+msgstr "Alle Status"
+
+#: admin/views/settings-page.php:747
+msgid "ID"
+msgstr "ID"
+
+#: admin/views/settings-page.php:748
+#: includes/class-returndesk-frontend.php:1797
+#: includes/class-returndesk-frontend.php:1876
+msgid "Order"
+msgstr "Bestellung"
+
+#: admin/views/settings-page.php:749
+msgid "Type"
+msgstr "Typ"
+
+#: admin/views/settings-page.php:750
+msgid "Qty"
+msgstr "Menge"
+
+#: admin/views/settings-page.php:751
+#: includes/class-returndesk-frontend.php:1798
+#: includes/class-returndesk-frontend.php:1884
+msgid "Status"
+msgstr "Status"
+
+#: admin/views/settings-page.php:752
+#: includes/class-returndesk-frontend.php:1636
+msgid "Reason"
+msgstr "Grund"
+
+#: admin/views/settings-page.php:753
+#: admin/views/settings-page.php:954
+msgid "Attachment"
+msgstr "Anhang"
+
+#: admin/views/settings-page.php:754
+msgid "Date"
+msgstr "Datum"
+
+#: admin/views/settings-page.php:755
+#: includes/class-returndesk-frontend.php:1801
+#: includes/class-returndesk-frontend.php:1891
+msgid "Actions"
+msgstr "Aktionen"
+
+#. translators: %d: number of attachments
+#: admin/views/settings-page.php:814
+#, php-format
+msgid "%d attachment"
+msgid_plural "%d attachments"
+msgstr[0] "%d Anhang"
+msgstr[1] "%d Anhänge"
+
+#: admin/views/settings-page.php:851
+msgid "Click to view details"
+msgstr "Für Details klicken"
+
+#: admin/views/settings-page.php:869
+#: includes/class-returndesk-frontend.php:1893
+msgid "View"
+msgstr "Ansehen"
+
+#: admin/views/settings-page.php:905
+msgid "Status:"
+msgstr "Status:"
+
+#: admin/views/settings-page.php:908
+msgid "Returned Items"
+msgstr "Zurückgesendete Artikel"
+
+#. translators: %d: order item id
+#: admin/views/settings-page.php:917
+#: includes/class-returndesk-frontend.php:2127
+#, php-format
+msgid "Item #%d"
+msgstr "Artikel #%d"
+
+#: admin/views/settings-page.php:934
+#, php-format
+msgid "Item %d"
+msgstr "Artikel %d"
+
+#: admin/views/settings-page.php:937
+msgid "Product Name"
+msgstr "Produktname"
+
+#: admin/views/settings-page.php:944
+msgid "Return Reason:"
+msgstr "Rücksendegrund:"
+
+#: admin/views/settings-page.php:947
+msgid "Return Message:"
+msgstr "Nachricht zur Rücksendung:"
+
+#: admin/views/settings-page.php:951
+msgid "Attachments:"
+msgstr "Anhänge:"
+
+#: admin/views/settings-page.php:972
+msgid "Save Settings"
+msgstr "Einstellungen speichern"
+
+#: admin/views/settings-page.php:973
+msgid "Reset to Defaults"
+msgstr "Auf Standard zurücksetzen"
+
+#: admin/views/tab-pro.php:11
+msgid "Get ReturnDesk PRO"
+msgstr "ReturnDesk PRO holen"
+
+#: admin/views/tab-pro.php:15
+msgid "A customer wants a different size"
+msgstr "Ein Kunde möchte eine andere Größe"
+
+#: admin/views/tab-pro.php:15
+msgid "A return, then a new order"
+msgstr "Eine Rücksendung, dann eine neue Bestellung"
+
+#: admin/views/tab-pro.php:15
+msgid "One exchange request"
+msgstr "Eine einzige Umtauschanfrage"
+
+#: admin/views/tab-pro.php:16
+msgid "You approve every simple request by hand"
+msgstr "Du genehmigst jede einfache Anfrage von Hand"
+
+#: admin/views/tab-pro.php:16
+msgid "Manual review each time"
+msgstr "Jedes Mal manuelle Prüfung"
+
+#: admin/views/tab-pro.php:16
+msgid "Auto-approve returns or exchanges"
+msgstr "Rücksendungen oder Umtausch automatisch genehmigen"
+
+#: admin/views/tab-pro.php:17
+msgid "Only one of three identical items is coming back"
+msgstr "Nur einer von drei gleichen Artikeln kommt zurück"
+
+#: admin/views/tab-pro.php:17
+msgid "The whole quantity is requested"
+msgstr "Die ganze Menge wird angefragt"
+
+#: admin/views/tab-pro.php:17
+msgid "The customer picks the quantity"
+msgstr "Der Kunde wählt die Menge"
+
+#: admin/views/tab-pro.php:18
+msgid "Returned items need to go back into stock"
+msgstr "Zurückgesendete Artikel müssen ins Lager"
+
+#: admin/views/tab-pro.php:18
+msgid "Update stock by hand"
+msgstr "Lagerbestand von Hand ändern"
+
+#: admin/views/tab-pro.php:18
+msgid "Automatic restock on approval"
+msgstr "Automatische Lagerbuchung bei Genehmigung"
+
+#: admin/views/tab-pro.php:24
+msgid "Self-service returns from My Account"
+msgstr "Rücksendungen selbst über „Mein Konto“"
+
+#: admin/views/tab-pro.php:25
+msgid "Return window, order statuses and sale items"
+msgstr "Frist, Bestellstatus und reduzierte Artikel"
+
+#: admin/views/tab-pro.php:26
+msgid "Exchange requests"
+msgstr "Umtauschanfragen"
+
+#: admin/views/tab-pro.php:27
+msgid "Part quantity requests"
+msgstr "Anfragen für Teilmengen"
+
+#: admin/views/tab-pro.php:28
+msgid "Excluded products and categories"
+msgstr "Ausgeschlossene Produkte und Kategorien"
+
+#: admin/views/tab-pro.php:30
+msgid "Handling"
+msgstr "Abwicklung"
+
+#: admin/views/tab-pro.php:31
+msgid "Approve or reject, with email templates"
+msgstr "Genehmigen oder ablehnen, mit E-Mail-Vorlagen"
+
+#: admin/views/tab-pro.php:32
+msgid "Auto-approve"
+msgstr "Automatische Genehmigung"
+
+#: admin/views/tab-pro.php:33
+msgid "Automatic restock and auto-close"
+msgstr "Automatische Lagerbuchung und Schließen"
+
+#: admin/views/tab-pro.php:35
+msgid "Refunds"
+msgstr "Erstattungen"
+
+#: admin/views/tab-pro.php:36
+msgid "Store credit coupons"
+msgstr "Guthaben-Gutscheine"
+
+#: admin/views/tab-pro.php:37
+msgid "Shipping fee in the refund amount"
+msgstr "Versandkosten im Erstattungsbetrag"
+
+#: admin/views/tab-pro.php:42
+msgid "Do I lose my current settings or requests?"
+msgstr "Verliere ich meine Einstellungen oder Anfragen?"
+
+#: admin/views/tab-pro.php:42
+msgid "No. PRO uses the same settings and requests. Activating PRO switches the free plugin off and keeps your data."
+msgstr "Nein. PRO nutzt dieselben Einstellungen und Anfragen. Beim Aktivieren von PRO wird das kostenlose Plugin deaktiviert, deine Daten bleiben erhalten."
+
+#: admin/views/tab-pro.php:43
+msgid "Does the free plugin keep working?"
+msgstr "Funktioniert das kostenlose Plugin weiterhin?"
+
+#: admin/views/tab-pro.php:43
+msgid "Yes. Nothing in the free plugin is limited or time-bound."
+msgstr "Ja. Nichts im kostenlosen Plugin ist eingeschränkt oder zeitlich begrenzt."
+
+#: admin/views/tab-pro.php:44
+msgid "What is store credit here?"
+msgstr "Was ist Shop-Guthaben?"
+
+#: admin/views/tab-pro.php:44
+msgid "A single-use WooCommerce coupon for the approved return amount."
+msgstr "Ein einmal nutzbarer WooCommerce-Gutschein über den genehmigten Betrag."
+
+#: admin/views/tab-pro.php:45
+msgid "Do customers need a new page?"
+msgstr "Brauchen Kunden eine neue Seite?"
+
+#: admin/views/tab-pro.php:45
+msgid "No. Requests stay in My Account, on the order screen."
+msgstr "Nein. Anfragen bleiben in „Mein Konto“ bei der Bestellung."
+
+#: admin/views/tab-pro.php:48
+msgid "Yes"
+msgstr "Ja"
+
+#: admin/views/tab-pro.php:49
+msgid "No"
+msgstr "Nein"
+
+#: admin/views/tab-pro.php:56
+msgid "New customer offer"
+msgstr "Neukundenangebot"
+
+#: admin/views/tab-pro.php:57
+msgid "Take 20% off your first order"
+msgstr "20 % Rabatt auf deine erste Bestellung"
+
+#: admin/views/tab-pro.php:58
+msgid "Enter the code at checkout. One use for each customer. Not valid on sale items."
+msgstr "Code an der Kasse eingeben. Einmal pro Kunde. Nicht gültig für reduzierte Artikel."
+
+#: admin/views/tab-pro.php:62
+msgid "Coupon code"
+msgstr "Gutscheincode"
+
+#: admin/views/tab-pro.php:63
+msgid "Copied"
+msgstr "Kopiert"
+
+#: admin/views/tab-pro.php:63
+msgid "Copy code"
+msgstr "Code kopieren"
+
+#: admin/views/tab-pro.php:71
+msgid "ReturnDesk PRO"
+msgstr "ReturnDesk PRO"
+
+#: admin/views/tab-pro.php:72
+msgid "Exchanges and faster returns"
+msgstr "Umtausch und schnellere Rücksendungen"
+
+#: admin/views/tab-pro.php:73
+msgid "Add exchanges, auto-approval and store credit to the return form your customers already use."
+msgstr "Ergänze das gewohnte Rücksendeformular um Umtausch, automatische Genehmigung und Shop-Guthaben."
+
+#: admin/views/tab-pro.php:76
+msgid "See what's included"
+msgstr "Enthaltenes ansehen"
+
+#: admin/views/tab-pro.php:79
+#: admin/views/tab-pro.php:211
+msgid "14-day money-back guarantee"
+msgstr "14 Tage Geld-zurück-Garantie"
+
+#: admin/views/tab-pro.php:80
+#: admin/views/tab-pro.php:212
+msgid "Priority email support"
+msgstr "Bevorzugter E-Mail-Support"
+
+#: admin/views/tab-pro.php:87
+msgid "Sample"
+msgstr "Beispiel"
+
+#: admin/views/tab-pro.php:88
+msgid "Exchange, 1 of 3 items"
+msgstr "Umtausch, 1 von 3 Artikeln"
+
+#: admin/views/tab-pro.php:88
+msgid "Different size"
+msgstr "Andere Größe"
+
+#: admin/views/tab-pro.php:88
+msgid "Auto approved"
+msgstr "Automatisch genehmigt"
+
+#: admin/views/tab-pro.php:89
+#: admin/views/tab-pro.php:143
+msgid "Return approved"
+msgstr "Rücksendung genehmigt"
+
+#: admin/views/tab-pro.php:89
+msgid "Items go back into stock"
+msgstr "Artikel gehen zurück ins Lager"
+
+#: admin/views/tab-pro.php:89
+msgid "Restocked"
+msgstr "Wieder eingelagert"
+
+#: admin/views/tab-pro.php:90
+msgid "No activity for 14 days"
+msgstr "Seit 14 Tagen keine Aktivität"
+
+#: admin/views/tab-pro.php:90
+msgid "Pending request"
+msgstr "Offene Anfrage"
+
+#: admin/views/tab-pro.php:90
+#: admin/views/tab-pro.php:155
+msgid "Closed"
+msgstr "Geschlossen"
+
+#: admin/views/tab-pro.php:91
+msgid "Refund with shipping fee"
+msgstr "Erstattung mit Versandkosten"
+
+#: admin/views/tab-pro.php:93
+msgid "Inside WooCommerce"
+msgstr "In WooCommerce"
+
+#: admin/views/tab-pro.php:94
+#: admin/views/tab-pro.php:141
+#: includes/class-returndesk-frontend.php:2083
+msgid "Store credit"
+msgstr "Shop-Guthaben"
+
+#: admin/views/tab-pro.php:94
+msgid "Single-use coupon"
+msgstr "Einmal-Gutschein"
+
+#: admin/views/tab-pro.php:99
+msgid "Offer exchanges"
+msgstr "Umtausch anbieten"
+
+#: admin/views/tab-pro.php:99
+msgid "Not only returns"
+msgstr "Nicht nur Rücksendungen"
+
+#: admin/views/tab-pro.php:100
+msgid "Approve automatically"
+msgstr "Automatisch genehmigen"
+
+#: admin/views/tab-pro.php:100
+msgid "Skip the manual step"
+msgstr "Den manuellen Schritt sparen"
+
+#: admin/views/tab-pro.php:101
+msgid "Keep the sale"
+msgstr "Den Verkauf behalten"
+
+#: admin/views/tab-pro.php:101
+msgid "Refund as store credit"
+msgstr "Als Shop-Guthaben erstatten"
+
+#: admin/views/tab-pro.php:105
+msgid "Before and after"
+msgstr "Vorher und nachher"
+
+#: admin/views/tab-pro.php:106
+msgid "Stop handling every request by hand"
+msgstr "Nicht mehr jede Anfrage von Hand bearbeiten"
+
+#: admin/views/tab-pro.php:112
+msgid "Your situation"
+msgstr "Deine Situation"
+
+#: admin/views/tab-pro.php:113
+#: admin/views/tab-pro.php:121
+msgid "With Free"
+msgstr "Mit Free"
+
+#: admin/views/tab-pro.php:114
+#: admin/views/tab-pro.php:122
+msgid "With PRO"
+msgstr "Mit PRO"
+
+#: admin/views/tab-pro.php:130
+msgid "What you unlock"
+msgstr "Das schaltest du frei"
+
+#: admin/views/tab-pro.php:131
+msgid "More options for every return"
+msgstr "Mehr Optionen für jede Rücksendung"
+
+#: admin/views/tab-pro.php:135
+msgid "Exchanges"
+msgstr "Umtausch"
+
+#: admin/views/tab-pro.php:136
+msgid "Exchanges get their own window, rules, guidelines and reasons."
+msgstr "Für Umtausch gibt es eigene Fristen, Regeln, Hinweise und Gründe."
+
+#: admin/views/tab-pro.php:137
+msgid "Return window"
+msgstr "Rückgabefrist"
+
+#: admin/views/tab-pro.php:137
+msgid "30 days"
+msgstr "30 Tage"
+
+#: admin/views/tab-pro.php:138
+msgid "Exchange window"
+msgstr "Umtauschfrist"
+
+#: admin/views/tab-pro.php:138
+msgid "7 days"
+msgstr "7 Tage"
+
+#: admin/views/tab-pro.php:142
+msgid "On approval, the customer gets a single-use coupon for the amount."
+msgstr "Bei Genehmigung erhält der Kunde einen Einmal-Gutschein über den Betrag."
+
+#: admin/views/tab-pro.php:143
+msgid "Coupon created"
+msgstr "Gutschein erstellt"
+
+#: admin/views/tab-pro.php:144
+msgid "Can be used"
+msgstr "Einlösbar"
+
+#: admin/views/tab-pro.php:144
+msgid "Once"
+msgstr "Einmal"
+
+#: admin/views/tab-pro.php:147
+msgid "Rules and exclusions"
+msgstr "Regeln und Ausnahmen"
+
+#: admin/views/tab-pro.php:148
+msgid "Exclude products or categories, allow part quantities and include shipping in the amount."
+msgstr "Produkte oder Kategorien ausschließen, Teilmengen erlauben und Versand im Betrag einrechnen."
+
+#: admin/views/tab-pro.php:149
+msgid "Gift cards excluded"
+msgstr "Geschenkkarten ausgeschlossen"
+
+#: admin/views/tab-pro.php:149
+msgid "Part quantity"
+msgstr "Teilmenge"
+
+#: admin/views/tab-pro.php:149
+msgid "Shipping fee"
+msgstr "Versandkosten"
+
+#: admin/views/tab-pro.php:152
+msgid "Auto-close"
+msgstr "Automatisch schließen"
+
+#: admin/views/tab-pro.php:153
+msgid "Close pending requests that go quiet, after the number of days you set."
+msgstr "Offene Anfragen ohne Aktivität nach der gewählten Anzahl Tage schließen."
+
+#: admin/views/tab-pro.php:154
+msgid "No activity"
+msgstr "Keine Aktivität"
+
+#: admin/views/tab-pro.php:154
+msgid "14 days"
+msgstr "14 Tage"
+
+#: admin/views/tab-pro.php:155
+msgid "Request"
+msgstr "Anfrage"
+
+#: admin/views/tab-pro.php:160
+msgid "Compare"
+msgstr "Vergleich"
+
+#: admin/views/tab-pro.php:161
+msgid "Free vs PRO, side by side"
+msgstr "Free und PRO im Vergleich"
+
+#: admin/views/tab-pro.php:167
+msgid "Feature"
+msgstr "Funktion"
+
+#: admin/views/tab-pro.php:168
+msgid "Free"
+msgstr "Free"
+
+#: admin/views/tab-pro.php:168
+msgid "Your plan"
+msgstr "Dein Tarif"
+
+#: admin/views/tab-pro.php:169
+msgid "PRO"
+msgstr "PRO"
+
+#: admin/views/tab-pro.php:169
+msgid "Recommended"
+msgstr "Empfohlen"
+
+#: admin/views/tab-pro.php:191
+msgid "Questions before you buy"
+msgstr "Fragen vor dem Kauf"
+
+#: admin/views/tab-pro.php:208
+msgid "Returns and exchanges in one place."
+msgstr "Rücksendungen und Umtausch an einem Ort."
+
+#: admin/views/tab-pro.php:209
+msgid "Your current settings and requests move to PRO."
+msgstr "Deine aktuellen Einstellungen und Anfragen werden in PRO übernommen."
+
+#: admin/views/tab-pro.php:214
+msgid "Get started with PRO"
+msgstr "Mit PRO starten"
+
+#: includes/class-returndesk-frontend.php:49
+msgid "Reason:"
+msgstr "Grund:"
+
+#: includes/class-returndesk-frontend.php:53
+msgid "Details:"
+msgstr "Details:"
+
+#: includes/class-returndesk-frontend.php:67
+msgid "Please enter your reason."
+msgstr "Bitte gib deinen Grund ein."
+
+#: includes/class-returndesk-frontend.php:74
+msgid "Please select a reason."
+msgstr "Bitte wähle einen Grund."
+
+#: includes/class-returndesk-frontend.php:88
+msgid "Please enter request details."
+msgstr "Bitte gib Details zur Anfrage ein."
+
+#: includes/class-returndesk-frontend.php:159
+#: includes/class-returndesk-frontend.php:164
+#: includes/class-returndesk-frontend.php:1310
+msgid "Returns"
+msgstr "Rücksendungen"
+
+#: includes/class-returndesk-frontend.php:185
+#: includes/class-returndesk-frontend.php:1325
+#: includes/class-returndesk-frontend.php:1591
+msgid "Please login to submit a return request."
+msgstr "Bitte melde dich an, um eine Rücksendung anzufragen."
+
+#: includes/class-returndesk-frontend.php:238
+#: includes/class-returndesk-frontend.php:1441
+#: includes/class-returndesk-frontend.php:1442
+#: includes/class-returndesk-frontend.php:1595
+msgid "Return Order"
+msgstr "Bestellung zurücksenden"
+
+#: includes/class-returndesk-frontend.php:271
+msgid "Invalid order selected."
+msgstr "Ungültige Bestellung ausgewählt."
+
+#: includes/class-returndesk-frontend.php:282
+msgid "A return request already exists for this order."
+msgstr "Für diese Bestellung gibt es bereits eine Rücksendeanfrage."
+
+#: includes/class-returndesk-frontend.php:300
+msgid "No items in this order are currently eligible for return."
+msgstr "Derzeit kann kein Artikel dieser Bestellung zurückgesendet werden."
+
+#: includes/class-returndesk-frontend.php:307
+#: includes/class-returndesk-frontend.php:540
+msgid "One or more selected items are not eligible."
+msgstr "Mindestens ein gewählter Artikel ist nicht berechtigt."
+
+#: includes/class-returndesk-frontend.php:311
+#: includes/class-returndesk-frontend.php:543
+msgid "Requested quantity exceeds available quantity."
+msgstr "Die angefragte Menge übersteigt die verfügbare Menge."
+
+#: includes/class-returndesk-frontend.php:343
+msgid "Request submitted successfully."
+msgstr "Anfrage erfolgreich gesendet."
+
+#: includes/class-returndesk-frontend.php:412
+#: includes/class-returndesk-frontend.php:443
+#: includes/class-returndesk-frontend.php:465
+#: includes/class-returndesk-frontend.php:482
+msgid "Upload failed. Please try again."
+msgstr "Upload fehlgeschlagen. Bitte versuche es erneut."
+
+#. translators: 1: max file size.
+#: includes/class-returndesk-frontend.php:423
+#, php-format
+msgid "File is too large. Maximum upload size is %s."
+msgstr "Die Datei ist zu groß. Maximale Größe: %s."
+
+#: includes/class-returndesk-frontend.php:435
+#: includes/class-returndesk-frontend.php:474
+msgid "File type is not allowed."
+msgstr "Dateityp nicht erlaubt."
+
+#: includes/class-returndesk-frontend.php:527
+#: includes/class-returndesk-frontend.php:931
+msgid "Request storage is unavailable."
+msgstr "Die Speicherung von Anfragen ist nicht verfügbar."
+
+#: includes/class-returndesk-frontend.php:532
+msgid "Please select at least one item."
+msgstr "Bitte wähle mindestens einen Artikel."
+
+#: includes/class-returndesk-frontend.php:564
+msgid "Could not create request. Please try again."
+msgstr "Anfrage konnte nicht erstellt werden. Bitte versuche es erneut."
+
+#: includes/class-returndesk-frontend.php:938
+#: includes/class-returndesk-frontend.php:963
+#: includes/class-returndesk-frontend.php:970
+msgid "Invalid request selected."
+msgstr "Ungültige Anfrage ausgewählt."
+
+#: includes/class-returndesk-frontend.php:943
+#: includes/class-returndesk-frontend.php:975
+msgid "Only pending requests can be cancelled."
+msgstr "Nur offene Anfragen können storniert werden."
+
+#: includes/class-returndesk-frontend.php:949
+#: includes/class-returndesk-frontend.php:981
+msgid "Request cancelled successfully."
+msgstr "Anfrage erfolgreich storniert."
+
+#: includes/class-returndesk-frontend.php:1057
+#: includes/class-returndesk-restrictions.php:216
+msgid "Return Request"
+msgstr "Rücksendeanfrage"
+
+#: includes/class-returndesk-frontend.php:1059
+msgid "Submit a Return Request"
+msgstr "Rücksendung anfragen"
+
+#: includes/class-returndesk-frontend.php:1071
+#: includes/class-returndesk-frontend.php:1454
+msgid "Return Product"
+msgstr "Produkt zurücksenden"
+
+#: includes/class-returndesk-frontend.php:1088
+msgid "Not eligible"
+msgstr "Nicht berechtigt"
+
+#: includes/class-returndesk-frontend.php:1093
+#: includes/class-returndesk-frontend.php:1470
+msgid "Qty."
+msgstr "Menge"
+
+#: includes/class-returndesk-frontend.php:1103
+#: includes/class-returndesk-frontend.php:1477
+msgid "Return reason*"
+msgstr "Rücksendegrund*"
+
+#: includes/class-returndesk-frontend.php:1107
+#: includes/class-returndesk-frontend.php:1481
+msgid "Please describe your issue*"
+msgstr "Bitte beschreibe dein Problem*"
+
+#: includes/class-returndesk-frontend.php:1113
+#: includes/class-returndesk-frontend.php:1113
+#: includes/class-returndesk-frontend.php:1489
+#: includes/class-returndesk-frontend.php:1490
+msgid "Add photo / file"
+msgstr "Foto / Datei hinzufügen"
+
+#: includes/class-returndesk-frontend.php:1122
+#: includes/class-returndesk-frontend.php:1496
+msgid "Submit Request"
+msgstr "Anfrage senden"
+
+#: includes/class-returndesk-frontend.php:1159
+msgid "Return Request Details"
+msgstr "Details zur Rücksendeanfrage"
+
+#. translators: 1: requested quantity, 2: created date
+#: includes/class-returndesk-frontend.php:1187
+#: includes/class-returndesk-frontend.php:1976
+#, php-format
+msgid "Return - Qty: %1$d - %2$s"
+msgstr "Rücksendung - Menge: %1$d - %2$s"
+
+#: includes/class-returndesk-frontend.php:1214
+#: includes/class-returndesk-frontend.php:2012
+msgid "View attachment"
+msgstr "Anhang ansehen"
+
+#: includes/class-returndesk-frontend.php:1228
+#: includes/class-returndesk-frontend.php:2037
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: includes/class-returndesk-frontend.php:1297
+msgid "Please login to access returns."
+msgstr "Bitte melde dich an, um auf Rücksendungen zuzugreifen."
+
+#: includes/class-returndesk-frontend.php:1311
+msgid "View and track your return requests. To submit a new request, open an order and click Return."
+msgstr "Sieh und verfolge deine Rücksendeanfragen. Für eine neue öffne eine Bestellung und klicke auf „Rücksendung“."
+
+#: includes/class-returndesk-frontend.php:1312
+msgid "Go to Orders"
+msgstr "Zu den Bestellungen"
+
+#: includes/class-returndesk-frontend.php:1347
+msgid "Start Return"
+msgstr "Rücksendung starten"
+
+#: includes/class-returndesk-frontend.php:1348
+msgid "Select an order to submit a return request."
+msgstr "Wähle eine Bestellung für die Rücksendung."
+
+#: includes/class-returndesk-frontend.php:1352
+msgid "Select order"
+msgstr "Bestellung wählen"
+
+#. translators: 1: order number, 2: date
+#: includes/class-returndesk-frontend.php:1360
+#, php-format
+msgid "#%1$s - %2$s"
+msgstr "#%1$s - %2$s"
+
+#: includes/class-returndesk-frontend.php:1370
+msgid "Load"
+msgstr "Laden"
+
+#: includes/class-returndesk-frontend.php:1377
+msgid "We could not find an order matching that ID."
+msgstr "Zu dieser ID wurde keine Bestellung gefunden."
+
+#: includes/class-returndesk-frontend.php:1387
+#: includes/class-returndesk-restrictions.php:123
+msgid "Returns are currently disabled."
+msgstr "Rücksendungen sind derzeit deaktiviert."
+
+#: includes/class-returndesk-frontend.php:1441
+msgid "Order View"
+msgstr "Bestellansicht"
+
+#: includes/class-returndesk-frontend.php:1485
+msgid "Refund method"
+msgstr "Erstattungsart"
+
+#: includes/class-returndesk-frontend.php:1486
+#: includes/class-returndesk-frontend.php:2086
+msgid "Original payment method"
+msgstr "Ursprüngliche Zahlungsart"
+
+#: includes/class-returndesk-frontend.php:1528
+msgid "Return Center"
+msgstr "Rücksendezentrum"
+
+#: includes/class-returndesk-frontend.php:1529
+msgid "Find your order to create and track return requests."
+msgstr "Finde deine Bestellung, um Rücksendungen anzufragen und zu verfolgen."
+
+#: includes/class-returndesk-frontend.php:1533
+msgid "Order ID"
+msgstr "Bestellnummer"
+
+#: includes/class-returndesk-frontend.php:1534
+msgid "Billing Email (optional)"
+msgstr "Rechnungs-E-Mail (optional)"
+
+#: includes/class-returndesk-frontend.php:1534
+msgid "Billing Email"
+msgstr "Rechnungs-E-Mail"
+
+#: includes/class-returndesk-frontend.php:1535
+msgid "Find Order"
+msgstr "Bestellung suchen"
+
+#: includes/class-returndesk-frontend.php:1547
+msgid "We could not find an order matching those details."
+msgstr "Zu diesen Angaben wurde keine Bestellung gefunden."
+
+#. translators: %d: quantity
+#: includes/class-returndesk-frontend.php:1585
+#: includes/class-returndesk-frontend.php:2144
+#, php-format
+msgid "Qty: %d"
+msgstr "Menge: %d"
+
+#: includes/class-returndesk-frontend.php:1642
+msgid "Select reason"
+msgstr "Grund wählen"
+
+#: includes/class-returndesk-frontend.php:1646
+msgid "Other"
+msgstr "Sonstiges"
+
+#: includes/class-returndesk-frontend.php:1649
+msgid "Enter other reason"
+msgstr "Anderen Grund eingeben"
+
+#. translators: %s: terms page URL
+#: includes/class-returndesk-frontend.php:1670
+#, php-format
+msgid "I agree to the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">Return Policy terms</a>."
+msgstr "Ich akzeptiere die <a href=\"%s\" target=\"_blank\" rel=\"noopener\">Rückgabebedingungen</a>."
+
+#: includes/class-returndesk-frontend.php:1696
+msgid "Please accept the return policy terms before submitting request."
+msgstr "Bitte akzeptiere die Rückgabebedingungen, bevor du die Anfrage sendest."
+
+#. translators: %s: return address
+#: includes/class-returndesk-frontend.php:1711
+#: includes/class-returndesk-frontend.php:1760
+#, php-format
+msgid "Return shipping address: %s"
+msgstr "Rücksendeadresse: %s"
+
+#: includes/class-returndesk-frontend.php:1769
+#: includes/class-returndesk-frontend.php:1788
+#: includes/class-returndesk-frontend.php:1905
+#: includes/class-returndesk-frontend.php:1924
+msgid "No requests submitted yet."
+msgstr "Noch keine Anfragen gesendet."
+
+#: includes/class-returndesk-frontend.php:1792
+msgid "My Return Requests"
+msgstr "Meine Rücksendeanfragen"
+
+#: includes/class-returndesk-frontend.php:1796
+#: includes/class-returndesk-frontend.php:1872
+msgid "Request ID"
+msgstr "Anfrage-ID"
+
+#: includes/class-returndesk-frontend.php:1799
+#: includes/class-returndesk-frontend.php:1885
+msgid "Request Type"
+msgstr "Anfragetyp"
+
+#: includes/class-returndesk-frontend.php:1800
+#: includes/class-returndesk-frontend.php:1887
+msgid "Total"
+msgstr "Gesamt"
+
+#. translators: %d: item count
+#: includes/class-returndesk-frontend.php:1866
+#, php-format
+msgid "for %d item"
+msgid_plural "for %d items"
+msgstr[0] "für %d Artikel"
+msgstr[1] "für %d Artikel"
+
+#: includes/class-returndesk-frontend.php:1928
+msgid "Order Requests"
+msgstr "Anfragen zur Bestellung"
+
+#: includes/class-returndesk-frontend.php:1989
+#: includes/class-returndesk-frontend.php:1991
+msgid "Order:"
+msgstr "Bestellung:"
+
+#: includes/class-returndesk-frontend.php:2022
+msgid "View Order"
+msgstr "Bestellung ansehen"
+
+#: includes/class-returndesk-frontend.php:2054
+msgid "Your return request has been approved. Please proceed with shipping the return item(s) back to us."
+msgstr "Deine Rücksendeanfrage wurde genehmigt. Bitte sende die Artikel an uns zurück."
+
+#: includes/class-returndesk-frontend.php:2057
+msgid "Your return request is submitted and currently under review. We will notify you once it is processed."
+msgstr "Deine Rücksendeanfrage ist eingegangen und wird geprüft. Wir melden uns nach der Bearbeitung."
+
+#: includes/class-returndesk-frontend.php:2059
+msgid "Your return request was not approved. Please contact our support team if you need any help."
+msgstr "Deine Rücksendeanfrage wurde nicht genehmigt. Wende dich bei Fragen an unseren Support."
+
+#: includes/class-returndesk-frontend.php:2061
+msgid "This return request has been cancelled. If needed, you can submit a new return request for this order."
+msgstr "Diese Rücksendeanfrage wurde storniert. Du kannst für diese Bestellung eine neue senden."
+
+#. translators: %s: refund method label
+#: includes/class-returndesk-frontend.php:2069
+#, php-format
+msgid "Refund method: %s."
+msgstr "Erstattungsart: %s."
+
+#: includes/class-returndesk-frontend.php:2091
+msgid "Refund method:"
+msgstr "Erstattungsart:"
+
+#: includes/class-returndesk-frontend.php:2100
+msgid "Return Product Details"
+msgstr "Details zum Rücksendeprodukt"
+
+#: includes/class-returndesk-restrictions.php:42
+msgid "Your return request has been submitted and is being reviewed."
+msgstr "Deine Rücksendeanfrage ist eingegangen und wird geprüft."
+
+#: includes/class-returndesk-restrictions.php:44
+msgid "Ensure all items are securely packed.\nShare tracking details after shipment.\nRefund is processed after inspection."
+msgstr "Verpacke alle Artikel sicher.\nTeile nach dem Versand die Sendungsnummer mit.\nDie Erstattung erfolgt nach der Prüfung."
+
+#: includes/class-returndesk-restrictions.php:58
+msgid "New Return Request for Order #{order_id}"
+msgstr "Neue Rücksendeanfrage zur Bestellung #{order_id}"
+
+#: includes/class-returndesk-restrictions.php:59
+msgid "A new {type} request was submitted. Request #{request_id}, Order #{order_id}, Status: {status}."
+msgstr "Eine neue Anfrage ({type}) wurde gesendet. Anfrage #{request_id}, Bestellung #{order_id}, Status: {status}."
+
+#: includes/class-returndesk-restrictions.php:60
+msgid "New Return Request Received"
+msgstr "Neue Rücksendeanfrage erhalten"
+
+#: includes/class-returndesk-restrictions.php:61
+msgid "Requested Items"
+msgstr "Angefragte Artikel"
+
+#: includes/class-returndesk-restrictions.php:62
+msgid "You can manage this request from your admin dashboard."
+msgstr "Du kannst diese Anfrage in deinem Admin-Bereich bearbeiten."
+
+#: includes/class-returndesk-restrictions.php:63
+msgid "Your Return Request for Order #{order_id}"
+msgstr "Deine Rücksendeanfrage zur Bestellung #{order_id}"
+
+#: includes/class-returndesk-restrictions.php:64
+msgid "Your request #{request_id} has been submitted. Current status: {status}."
+msgstr "Deine Anfrage #{request_id} wurde gesendet. Aktueller Status: {status}."
+
+#: includes/class-returndesk-restrictions.php:65
+msgid "Your Return Request Received!"
+msgstr "Deine Rücksendeanfrage ist eingegangen!"
+
+#: includes/class-returndesk-restrictions.php:66
+#: includes/class-returndesk-restrictions.php:71
+#: includes/class-returndesk-restrictions.php:81
+#: includes/class-returndesk-restrictions.php:86
+msgid "Requested Return Items"
+msgstr "Zurückzusendende Artikel"
+
+#: includes/class-returndesk-restrictions.php:67
+#: includes/class-returndesk-restrictions.php:72
+#: includes/class-returndesk-restrictions.php:82
+#: includes/class-returndesk-restrictions.php:87
+msgid "Thank you, {site_title}"
+msgstr "Vielen Dank, {site_title}"
+
+#: includes/class-returndesk-restrictions.php:68
+msgid "Update for Your Request on Order #{order_id}"
+msgstr "Neuigkeiten zu deiner Anfrage für Bestellung #{order_id}"
+
+#: includes/class-returndesk-restrictions.php:69
+msgid "Your request #{request_id} ({type}) is now {status}."
+msgstr "Deine Anfrage #{request_id} ({type}) hat jetzt den Status {status}."
+
+#: includes/class-returndesk-restrictions.php:70
+msgid "Your Return Request Update"
+msgstr "Update zu deiner Rücksendeanfrage"
+
+#: includes/class-returndesk-restrictions.php:73
+msgid "Your Return Request Has Been Approved (Order #{order_id})"
+msgstr "Deine Rücksendeanfrage wurde genehmigt (Bestellung #{order_id})"
+
+#: includes/class-returndesk-restrictions.php:74
+msgid "Good news! Your request #{request_id} has been approved.\n\nNext steps:\n{return_guidelines}"
+msgstr "Gute Nachrichten! Deine Anfrage #{request_id} wurde genehmigt.\n\nNächste Schritte:\n{return_guidelines}"
+
+#: includes/class-returndesk-restrictions.php:75
+msgid "Return Request Approved"
+msgstr "Rücksendeanfrage genehmigt"
+
+#: includes/class-returndesk-restrictions.php:76
+msgid "Approved Return Items"
+msgstr "Genehmigte Rücksendeartikel"
+
+#: includes/class-returndesk-restrictions.php:77
+msgid "If you have questions, reply to this email or contact our support team."
+msgstr "Bei Fragen antworte auf diese E-Mail oder wende dich an unseren Support."
+
+#: includes/class-returndesk-restrictions.php:78
+msgid "Your Return Request Was Rejected (Order #{order_id})"
+msgstr "Deine Rücksendeanfrage wurde abgelehnt (Bestellung #{order_id})"
+
+#: includes/class-returndesk-restrictions.php:79
+msgid "Your request #{request_id} could not be approved at this time.\n\nIf you believe this is a mistake, please contact us with your order details."
+msgstr "Deine Anfrage #{request_id} konnte derzeit nicht genehmigt werden.\n\nWenn du das für einen Fehler hältst, kontaktiere uns mit deinen Bestelldaten."
+
+#: includes/class-returndesk-restrictions.php:80
+msgid "Return Request Rejected"
+msgstr "Rücksendeanfrage abgelehnt"
+
+#: includes/class-returndesk-restrictions.php:83
+msgid "Your Return Request Was Cancelled (Order #{order_id})"
+msgstr "Deine Rücksendeanfrage wurde storniert (Bestellung #{order_id})"
+
+#: includes/class-returndesk-restrictions.php:84
+msgid "Your request #{request_id} has been cancelled."
+msgstr "Deine Anfrage #{request_id} wurde storniert."
+
+#: includes/class-returndesk-restrictions.php:85
+msgid "Return Request Cancelled"
+msgstr "Rücksendeanfrage storniert"
+
+#: includes/class-returndesk-restrictions.php:109
+msgid "Invalid order item."
+msgstr "Ungültiger Bestellartikel."
+
+#: includes/class-returndesk-restrictions.php:114
+msgid "This item is not eligible for requests."
+msgstr "Für diesen Artikel sind keine Anfragen möglich."
+
+#: includes/class-returndesk-restrictions.php:119
+msgid "Sale products are not eligible for return."
+msgstr "Reduzierte Produkte können nicht zurückgesendet werden."
+
+#: includes/class-returndesk-restrictions.php:127
+msgid "Order status is not eligible for return."
+msgstr "Der Bestellstatus erlaubt keine Rücksendung."
+
+#. translators: %d: days
+#: includes/class-returndesk-restrictions.php:139
+#, php-format
+msgid "Request window expired. Allowed within %d days."
+msgstr "Die Frist ist abgelaufen. Möglich innerhalb von %d Tagen."
+
+#: includes/class-returndesk-restrictions.php:149
+msgid "A request already exists for full quantity."
+msgstr "Für die gesamte Menge gibt es bereits eine Anfrage."
+
+#: includes/class-returndesk-restrictions.php:217
+msgid "Return Approved"
+msgstr "Rücksendung genehmigt"
+
+#: includes/class-returndesk-restrictions.php:218
+msgid "Return Rejected"
+msgstr "Rücksendung abgelehnt"
+
+#: includes/class-returndesk-restrictions.php:219
+msgid "Return Cancelled"
+msgstr "Rücksendung storniert"
+
+#. translators: %s: WooCommerce plugin URL
+#: windcodex-returndesk.php:57
+#, php-format
+msgid "<strong>ReturnDesk</strong> requires <a href=\"%s\">WooCommerce</a> to be installed and active."
+msgstr "<strong>ReturnDesk</strong> benötigt ein installiertes und aktiviertes <a href=\"%s\">WooCommerce</a>."
+
+#. translators: %s: ReturnDesk Pro plugin URL
+#: windcodex-returndesk.php:81
+msgid "<strong>WindCodex ReturnDesk</strong> cannot be activated while <strong>ReturnDesk Pro</strong> is active."
+msgstr "<strong>WindCodex ReturnDesk</strong> kann nicht aktiviert werden, solange <strong>ReturnDesk Pro</strong> aktiv ist."
